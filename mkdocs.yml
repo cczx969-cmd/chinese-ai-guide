@@ -1,1 +1,38 @@
+site_name: 中文 AI 指南
+site_url: https://cczx969-cmd.github.io/chinese-ai-guide/
+site_description: 面向中文开发者的 AI 学习与开源指南
+site_author: Chinese AI Guide Contributors
 
+repo_url: https://github.com/cczx969-cmd/chinese-ai-guide
+repo_name: cczx969-cmd/chinese-ai-guide
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - 首页: index.md
+  - 入门指南:
+      - AI 入门: guide/ai-intro.md
+      - ChatGPT 使用指南: guide/chatgpt.md
+  - 开发工具:
+      - GitHub 入门: tools/github.md
+      - AI 编程入门: tools/ai-coding.md
+  - 项目介绍: about.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+plugins:
+  - search
